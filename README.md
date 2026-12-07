@@ -1,5 +1,3 @@
-<img width="941" height="872" alt="cicd" src="https://github.com/user-attachments/assets/3e9f6e52-9daa-4de4-8eea-17265b1e4724" />
-```markdown
 # Project 02: End-to-End CI/CD & DevSecOps Pipeline (GitHub Actions + Trivy + Docker Hub)
 
 [![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)](https://github.com/auladwd)
@@ -51,8 +49,8 @@ flowchart LR
 ### 1. Clone & Navigate
 
 ```bash
-git clone [https://github.com/auladwd/devops-cicd-pipeline.git](https://github.com/auladwd/devops-cicd-pipeline.git)
-cd devops-cicd-pipeline/app
+git clone https://github.com/auladwd/cicd-devsecops-github-actions-trivy.git
+cd cicd-devsecops-github-actions-trivy/app
 
 ```
 
@@ -107,12 +105,10 @@ git push origin v1.0.0
 
 ---
 
-## CV / Resume Summary
+## 📸 Screenshot
 
-* *Engineered an automated CI/CD pipeline using GitHub Actions to run automated linting, unit/integration tests, and multi-stage Docker builds.*
-* *Integrated Trivy container vulnerability scanning into the CI pipeline to block images with fixable CRITICAL/HIGH CVEs before registry publishing.*
-* *Automated semantic versioning (`v*`), commit-SHA tagging, and Buildx layer caching to publish production images to Docker Hub (`auladdevops`).*
+<img width="941" height="872" alt="cicd" src="https://github.com/user-attachments/assets/3e9f6e52-9daa-4de4-8eea-17265b1e4724" />
 
-```
+---
 
-```
+**Author:** Md. Aulad Hossen · [auladhossen.com](https://auladhossen.com) · [LinkedIn](https://linkedin.com/in/auladwd)
